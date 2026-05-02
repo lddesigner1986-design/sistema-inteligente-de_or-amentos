@@ -1,6 +1,6 @@
 # sistema-inteligente-de_orçamentos
-Sistema inteligente de solicitação de orça mentos utilizando Carrd, Tally e Google Sheets.
-# README — Sistema Inteligente de Solicitação de Serviços
+Sistema inteligente de solicitação de orçamentos utilizando Carrd, Tally e Google Sheets.
+# README — Sistema Inteligente de Solicitação de Orçamentos
 
 ## Objetivo do projeto
 Este projeto foi desenvolvido com o objetivo de automatizar solicitações de orçamento para serviços da construção civil utilizando ferramentas no-code e integração web.
