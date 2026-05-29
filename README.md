@@ -2,7 +2,7 @@
 
 ## Descrição
 
-Sistema digital desenvolvido para automatizar solicitações de orçamentos da empressa jgl renovações e obras  utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.
+Sistema digital desenvolvido para automatizar solicitações de orçamentos da empresa jgl renovações e obras  utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.
 
 O projeto foi criado para auxiliar pequenos negócios locais a organizar solicitações de serviços de forma prática, rápida e eficiente, sem necessidade de programação avançada.
 
