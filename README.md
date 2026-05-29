@@ -1,60 +1,145 @@
-# sistema-inteligente-de_orçamentos
-Sistema inteligente de solicitação de orçamentos utilizando Carrd, Tally e Google Sheets.
-# README — Sistema Inteligente de Solicitação de Orçamentos
+# Sistema Inteligente de Solicitação de Serviços via WhatsApp Business
 
-## Objetivo do projeto
-Este projeto foi desenvolvido com o objetivo de automatizar solicitações de orçamento para serviços da construção civil utilizando ferramentas no-code e integração web.
+## Descrição
 
-A solução combina:
-- landing page profissional;
-- formulário interativo;
-- integração automática com Google Sheets.
+Sistema digital desenvolvido para automatizar solicitações de orçamento na construção civil utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.
+
+O projeto foi criado para auxiliar pequenos negócios locais a organizar solicitações de serviços de forma prática, rápida e eficiente, sem necessidade de programação avançada.
 
 ---
 
-# Funcionalidades
-- Landing page responsiva;
-- Formulário inteligente;
-- Lógica condicional;
-- Armazenamento automático das respostas;
-- Integração com Google Sheets;
-- Interface adaptada para dispositivos móveis.
+## Objetivo do Projeto
+
+Desenvolver uma solução digital utilizando ferramentas no-code para automatizar o processo de solicitação de orçamentos e armazenamento de informações dos clientes.
 
 ---
 
-# Tecnologias utilizadas
-- Carrd;
-- Tally;
-- Google Sheets;
-- HTML;
-- CSS.
+## Funcionalidades
+
+- Formulário interativo desenvolvido no Tally;
+- Lógica condicional para exibição dinâmica de campos;
+- Integração automática com Google Sheets;
+- Armazenamento organizado das respostas;
+- Fluxo de atendimento via WhatsApp Business;
+- Interface responsiva para dispositivos móveis e computadores.
 
 ---
 
-# Como utilizar
-1. Acesse a landing page do projeto;
-2. Clique em “Solicitar Orçamento”;
-3. Preencha as informações solicitadas;
-4. Envie o formulário.
+## Fluxo do Sistema
 
-As respostas serão registradas automaticamente na planilha integrada.
+Cliente acessa o WhatsApp Business
+
+↓
+
+Clica no link do formulário
+
+↓
+
+Preenche as informações solicitadas
+
+↓
+
+Os dados são enviados automaticamente para o Google Sheets
+
+↓
+
+A empresa recebe as informações organizadas para atendimento
 
 ---
 
-# Aplicações práticas e divulgação
+## Tecnologias Utilizadas
 
-A landing page desenvolvida pode ser utilizada em campanhas digitais e divulgação online, permitindo que pequenos negócios da construção civil realizem captação de clientes de forma mais organizada e profissional.
+- WhatsApp Business
+- Tally Forms
+- Google Sheets
+- HTML
+- CSS
 
-O link da aplicação pode ser compartilhado em:
+---
+
+## Aplicação Prática
+
+A solução pode ser utilizada por:
+
+- Empresas de construção civil;
+- Empreiteiros;
+- Prestadores de serviços;
+- Profissionais autônomos;
+- Pequenos negócios locais.
+
+O formulário pode ser divulgado através de:
+
+- WhatsApp Business;
 - Instagram;
-- WhatsApp;
 - Facebook;
-- anúncios online;
-- cartões digitais;
-- sites institucionais.
+- Anúncios online;
+- Cartões digitais;
+- Sites institucionais.
 
-Link da landing page:
-(https://jgl-orcamentos.carrd.co/)
+---
 
-Link do formulário:
-[https://tally.so/r/XxO4JY](https://tally.so/r/XxO4JY)
+## Padrões Web Aplicados
+
+### HTML
+
+Foi utilizado HTML básico para compreender a estruturação de elementos em páginas web.
+
+Exemplo:
+
+```html
+<div class="jgl-box">
+  <h2>Solicitação de Serviços</h2>
+  <p>Preencha o formulário para receber seu orçamento.</p>
+</div>
+```
+
+### CSS
+
+Foi utilizado CSS para personalização visual da interface.
+
+Exemplo:
+
+```css
+.jgl-box {
+  background-color: #1E3A5F;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+```
+
+### JavaScript
+
+Não foi utilizado JavaScript manual neste projeto.
+
+As interações dinâmicas foram implementadas utilizando os recursos nativos de lógica condicional do Tally.
+
+---
+
+## Responsividade e Acessibilidade
+
+O sistema foi desenvolvido considerando boas práticas de usabilidade, incluindo:
+
+- Navegação simples;
+- Textos claros e objetivos;
+- Interface responsiva;
+- Compatibilidade com dispositivos móveis;
+- Organização intuitiva das informações.
+
+---
+
+## Formulário do Projeto
+
+Acesse o formulário através do link abaixo:
+
+https://tally.so/r/XxO4JY
+
+---
+
+## Autor
+
+Josileido Gomes de Lima
+
+Projeto desenvolvido para a disciplina:
+
+**Personalização e Integração Web: Criando Experiências Visuais com No Code e Web Standards**
