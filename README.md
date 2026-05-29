@@ -1,8 +1,8 @@
-# Sistema Inteligente de Solicitação de Serviços via WhatsApp Business
+# Sistema Inteligente de Solicitação de Orçamentos da jgl renovações e obras
 
 ## Descrição
 
-Sistema digital desenvolvido para automatizar solicitações de orçamento na construção civil utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.
+Sistema digital desenvolvido para automatizar solicitações de orçamentos da empressa jgl renovações e obras  utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.
 
 O projeto foi criado para auxiliar pequenos negócios locais a organizar solicitações de serviços de forma prática, rápida e eficiente, sem necessidade de programação avançada.
 
@@ -139,7 +139,5 @@ https://tally.so/r/XxO4JY
 ## Autor
 
 Josileido Gomes de Lima
-
-Projeto desenvolvido para a disciplina:
 
 **Personalização e Integração Web: Criando Experiências Visuais com No Code e Web Standards**
