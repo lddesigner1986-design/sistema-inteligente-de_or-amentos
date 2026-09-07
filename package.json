@@ -1,0 +1,26 @@
+{
+  "name": "sistema-orcamentos-inteligente",
+  "version": "1.0.0",
+  "description": "Sistema digital desenvolvido para automatizar solicitações de orçamentos da empresa jgl renovações e obras  utilizando WhatsApp Business, formulário interativo no Tally e integração automática com Google Sheets.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lddesigner1986-design/sistema-inteligente-de_orcamentos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lddesigner1986-design/sistema-inteligente-de_orcamentos/issues"
+  },
+  "homepage": "https://github.com/lddesigner1986-design/sistema-inteligente-de_orcamentos#readme",
+  "dependencies": {
+    "axios": "^1.20.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
